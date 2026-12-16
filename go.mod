@@ -29,7 +29,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	github.com/tkuchiki/go-timezone v0.2.3
-	github.com/valyala/fasthttp v1.82.0
+	github.com/valyala/fasthttp v1.83.0
 	github.com/valyala/fastjson v1.6.10
 	github.com/valyala/quicktemplate v1.8.0
 	github.com/yuin/goldmark v1.8.7
